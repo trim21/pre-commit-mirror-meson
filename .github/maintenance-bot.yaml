@@ -1,0 +1,9 @@
+# Migrated from .github/mergify.yml by maintenance-bot
+pull_request_rules:
+    - name: label conflicts
+      conditions:
+        - conflict
+      actions:
+        label:
+            toggle:
+                - conflict
