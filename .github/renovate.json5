@@ -3,5 +3,6 @@
     "config:recommended",
     ":dependencyDashboard"
   ],
-  automerge: true
+  labels: ["ci:auto-merge", "dependencies"],
+  rebaseWhen: "conflicted"
 }
